@@ -177,4 +177,4 @@ I am a third-year **Computer Systems** student at **Riga Technical University** 
 
 ## Licence
 
-© 2026 Edasu Yadik. All rights reserved. This repository is a showcase only; no licence is granted to copy, modify or redistribute its content.
+© 2026 Edasu Yadık. All rights reserved. This repository is a showcase only; no licence is granted to copy, modify or redistribute its content.
